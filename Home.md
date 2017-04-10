@@ -8,4 +8,4 @@ Le choix du développement natif, en dehors du temps de développement plus impo
 
 Le design est un point important mais nous n'avions pas suffisamment de temps ni un réel besoin de personnalisation pour en élaborer un pour chaque plateforme. Ionic offre un design de base correct qui correspondait à nos attentes, nous n'avions pas besoin de plus.
 
-Pour conclure, Ionic semble le meilleur compromis entre rapidité de développement et performances pour une petite application, il nous a donc semblé le choix le plus judicieux pour notre application CV.
+Pour conclure, Ionic semble le meilleur compromis entre rapidité de développement et performances pour une petite application, il nous a donc semblé être le choix le plus judicieux pour notre application CV.
