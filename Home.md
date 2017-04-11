@@ -36,9 +36,9 @@ Pour réaliser l'icône et le splashscreen, nous avons utilisé l'icône faite p
 
 Afin d'avoir toutes les résolutions d'icônes et de splashscreen, nous avons dû utiliser la commande `ionic resources`, cela génère toutes les icones et splashscreen pour les plateformes qui ont été ajoutées au préalable.
 
-###
+### Envoi d'email
 
-
+Pour pouvoir contacter l'auteur de l'application, nous avons utilisé simplement le `mailto` d'HTML. Par contre tout le contenu du mail est rempli dynamiquement grâce aux `Ng-Model`. Tout le contenu du mail est aussi traduit dans les 4 langues de notre application.
 
 ### Liens utiles: 
 Voici le lien du fichier de conception de notre application : [Document PDF de conception](https://github.com/LauraDFLD/IonicCV/blob/master/Conception_IonicCv_DAUFELD_FAFOURNOUX.pdf)
