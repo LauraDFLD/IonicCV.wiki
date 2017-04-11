@@ -43,7 +43,7 @@ Pour pouvoir contacter l'auteur de l'application, nous avons utilisé simplement
 ### Liens utiles: 
 Voici le lien du fichier de conception de notre application : [Document PDF de conception](https://github.com/LauraDFLD/IonicCV/blob/master/Conception_IonicCv_DAUFELD_FAFOURNOUX.pdf)
 
-Voici le lien vers l'apk : (en cours de génération)
+Voici le lien vers l'apk : [APK](https://github.com/LauraDFLD/IonicCV/blob/master/IonicCV.apk)
 
 Voici le lien vers le code de l'application : [Code de l'application](https://github.com/LauraDFLD/IonicCV)
 
