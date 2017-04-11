@@ -24,13 +24,13 @@ La langue utilisée par l'application est celle du téléphone. Si la langue du 
 
 Pour cela, nous avons utilisé le plugin Ng-translate.
 
-###La caméra
+### La caméra
 
 Pour afficher notre photo de "profil", nous affichons une image par défaut, et celle-ci peut être remplacée lorsque l'utilisateur clique sur le bouton pour changer la photo. L'application par défaut de l'appareil photo s'ouvre et il peut prendre une photo. Celle ci remplacera la photo par défaut.
 
 Pour cela, nous avons utilisé le plugin Cordova Camera.
 
-###SplashScreen & Icon
+### SplashScreen & Icon
 
 Pour réaliser l'icône et le splashscreen, nous avons utilisé l'icône faite par [Madebyoliver](http://www.flaticon.com/authors/madebyoliver) de www.flaticon.com 
 
@@ -40,9 +40,9 @@ Afin d'avoir toutes les résolutions d'icônes et de splashscreen, nous avons d�
 
 
 
+**Liens utiles: **
+Voici le lien du fichier de conception de notre application : [Document PDF de conception](https://github.com/LauraDFLD/IonicCV/blob/master/Conception_IonicCv_DAUFELD_FAFOURNOUX.pdf)
 
-**Voici le lien du fichier de conception de notre application : [Document PDF de conception]**(https://github.com/LauraDFLD/IonicCV/blob/master/Conception_IonicCv_DAUFELD_FAFOURNOUX.pdf)
-
-**Voici le lien vers l'apk :** 
+Voici le lien vers l'apk :
 
 
