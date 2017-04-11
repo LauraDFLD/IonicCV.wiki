@@ -10,8 +10,39 @@ Le design est un point important mais nous n'avions pas suffisamment de temps ni
 
 Pour conclure, Ionic semble le meilleur compromis entre rapidité de développement et performances pour une petite application, il nous a donc semblé être le choix le plus judicieux pour notre application CV.
 
-Voici le lien du fichier de conception de notre application : [Document PDF de conception](https://github.com/LauraDFLD/IonicCV/blob/master/Conception_IonicCv_DAUFELD_FAFOURNOUX.pdf)
+## Points techniques approfondis niveau développement
 
-Voici le lien vers l'apk : 
+### Traduction
+
+Nous avons choisi de traduire notre application en 4 langues:
+*Français
+*Anglais
+*Espagnol
+*Italien
+
+La langue utilisée par l'application est celle du téléphone. Si la langue du téléphone n'existe pas dans nos traductions, l'application sera lancée en anglais.
+
+Pour cela, nous avons utilisé le plugin Ng-translate.
+
+###La caméra
+
+Pour afficher notre photo de "profil", nous affichons une image par défaut, et celle-ci peut être remplacée lorsque l'utilisateur clique sur le bouton pour changer la photo. L'application par défaut de l'appareil photo s'ouvre et il peut prendre une photo. Celle ci remplacera la photo par défaut.
+
+Pour cela, nous avons utilisé le plugin Cordova Camera.
+
+###SplashScreen & Icon
+
+Pour réaliser l'icône et le splashscreen, nous avons utilisé l'icône faite par [Madebyoliver](http://www.flaticon.com/authors/madebyoliver) de www.flaticon.com 
+
+Afin d'avoir toutes les résolutions d'icônes et de splashscreen, nous avons dû utiliser la commande `ionic resources`, cela génère toutes les icones et splashscreen pour les plateformes qui ont été ajoutées au préalable.
+
+###
+
+
+
+
+**Voici le lien du fichier de conception de notre application : [Document PDF de conception]**(https://github.com/LauraDFLD/IonicCV/blob/master/Conception_IonicCv_DAUFELD_FAFOURNOUX.pdf)
+
+**Voici le lien vers l'apk :** 
 
 
