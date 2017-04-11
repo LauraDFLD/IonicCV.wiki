@@ -45,4 +45,6 @@ Voici le lien du fichier de conception de notre application : [Document PDF de c
 
 Voici le lien vers l'apk : (en cours de génération)
 
+Voici le lien vers le code de l'application : [Code de l'application](https://github.com/LauraDFLD/IonicCV)
+
 
