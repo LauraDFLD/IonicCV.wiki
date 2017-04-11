@@ -15,10 +15,10 @@ Pour conclure, Ionic semble le meilleur compromis entre rapidité de développem
 ### Traduction
 
 Nous avons choisi de traduire notre application en 4 langues:
-*Français
-*Anglais
-*Espagnol
-*Italien
+* Français
+* Anglais
+* Espagnol
+* Italien
 
 La langue utilisée par l'application est celle du téléphone. Si la langue du téléphone n'existe pas dans nos traductions, l'application sera lancée en anglais.
 
