@@ -43,6 +43,6 @@ Afin d'avoir toutes les résolutions d'icônes et de splashscreen, nous avons d�
 ### Liens utiles: 
 Voici le lien du fichier de conception de notre application : [Document PDF de conception](https://github.com/LauraDFLD/IonicCV/blob/master/Conception_IonicCv_DAUFELD_FAFOURNOUX.pdf)
 
-Voici le lien vers l'apk :
+Voici le lien vers l'apk : (en cours de génération)
 
 
